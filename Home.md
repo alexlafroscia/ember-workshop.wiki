@@ -40,7 +40,17 @@ $ npm install -g ember-cli@1.13.8
 
 ### Windows Instructions
 
-Coming Soon
+You can find the installer for Node [here](https://nodejs.org/download/release/v0.12.7/docs/); just click the `Install` button, run the installer and let it do it's thing.
+
+Once you're finished, open up the command prompt (you can search for it from the `Start` menu) and then run the following commands:
+
+```bash
+$ npm install -g bower@1.6.5
+$ npm install -g ember-cli@1.13.8
+```
+
+Once they're complete, you're good to move on to the [project setup](#setting-up-this-project).
+
 ### Linux Instructions
 
 Node should be available through whatever package manager your linux distribution uses; if you're running Linux, you don't need my help with this.  Once you've got Node installed, just run the following to get Bower and Ember installed:
