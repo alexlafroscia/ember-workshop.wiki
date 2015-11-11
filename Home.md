@@ -62,7 +62,7 @@ $ npm install -g ember-cli@1.13.8
 
 ## Setting up this Project
 
-Now that we have Node, NPM and the Ember CLI installed, we're almost done.  Clone this repository to your computer and then follow the following steps:
+Now that we have Node, NPM and the Ember CLI installed, we're almost done.  [Clone this repository](https://help.github.com/articles/cloning-a-repository/) to your computer and then follow these steps:
 
 ```bash
 $ cd path/to/this/repo
