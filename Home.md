@@ -60,7 +60,7 @@ $ npm install
 $ bower install
 ```
 
-NPM will take a while to do it's thing; that's OK.  Just let it un
+This will take a while; that's OK.  Once those commands finish, you'll be all set for the workshop!
 
 [ember-cli]: https://github.com/ember-cli/ember-cli "Ember CLI Build Tool"
 [nitrous-instructions]: https://community.nitrous.io/tutorials/getting-started-with-ember-cli
